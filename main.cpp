@@ -52,7 +52,7 @@ int main(){
             }
             if(temp2 == "0b"){
                 if(VerifyBinNumber(temp3) == true){
-                    int finalytemp = stoull(temp3, nullptr, 2);
+                    unsigned long long int finalytemp = stoull(temp3, nullptr, 2);
                     cout << "OCT: " << oct << finalytemp << "\n";
                     cout << "DEC: " << dec << finalytemp << "\n";
                     cout << "HEX: " << hex << finalytemp << "\n";
@@ -64,7 +64,7 @@ int main(){
             }
             else if(temp2 == "0x"){
                 if(VerifyHexNumber(temp3) == true){
-                    int finalytemp = stoull(temp3, nullptr, 16);
+                    unsigned long long int finalytemp = stoull(temp3, nullptr, 16);
                     cout << "OCT: " << oct << finalytemp << "\n";
                     cout << "DEC: " << dec << finalytemp << "\n";
                     cout << "BIN: " << format("{:b}", finalytemp) << "\n";
@@ -77,7 +77,7 @@ int main(){
             }
             else if(temp2 == "0o"){
                 if(VerifyOctNumber(temp3) == true){
-                    int finalytemp = stoull(temp3, nullptr, 8);
+                    unsigned long long int finalytemp = stoull(temp3, nullptr, 8);
                     cout << "DEC: " << dec << finalytemp << "\n";
                     cout << "BIN: " << format("{:b}", finalytemp) << "\n";
                     cout << "HEX: " << hex << finalytemp << "\n";
@@ -90,7 +90,7 @@ int main(){
             }
             else if(temp2 == "0d"){
                 if(VerifyDecNumber(temp3) == true){
-                    int finalytemp = stoull(temp3, nullptr, 10);
+                    unsigned long long int finalytemp = stoull(temp3, nullptr, 10);
                     cout << "HEX: " << hex << finalytemp << "\n";
                     cout << "OCT: " << oct << finalytemp << "\n";
                     cout << "BIN: " << format("{:b}", finalytemp) << "\n";
